@@ -1,0 +1,10 @@
+{
+  "name": "Besouro: A Última Corrida",
+  "short_name": "Besouro",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0c120c",
+  "theme_color": "#142015",
+  "icons": []
+}
